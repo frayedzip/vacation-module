@@ -1,0 +1,12 @@
+.DS_Store
+.playwright-cli/
+node_modules/
+output/
+
+udaipur-prospector/.env
+udaipur-prospector/.venv/
+udaipur-prospector/venv/
+udaipur-prospector/cache/
+udaipur-prospector/output/
+udaipur-prospector/__pycache__/
+udaipur-prospector/.pytest_cache/
